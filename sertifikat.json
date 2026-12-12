@@ -1,1 +1,23 @@
-[]
+[
+  {
+    "kode": "0112",
+    "nama": "Tappu Singh",
+    "peringkat": "Juara 1",
+    "event": "Triathlon VOL.01",
+    "tanggal": "2026-12-11"
+  },
+  {
+    "kode": "0212",
+    "nama": "Lawbert Jasurint",
+    "peringkat": "Juara 2",
+    "event": "Triathlon VOL.01",
+    "tanggal": "2026-12-11"
+  },
+  {
+    "kode": "0312",
+    "nama": "Michael Glamora",
+    "peringkat": "Juara 3",
+    "event": "Triathlon VOL.01",
+    "tanggal": "2026-12-11"
+  }
+]
