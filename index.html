@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Techart Group | Automotive & Public Service</title>
 <meta name="description" content="Techart Group adalah Multi-Sector Business Enterprise di San Andreas dengan fokus Automotive dan Public Service. Lihat layanan, event Triathlon VOL.01, dan rekrutmen.">
-<meta name="claude:search" content="Website company profile Techart Group, perusahaan multi-sektor bidang Automotive dan Public Service di San Andreas. Memuat layanan (Workshop, Modshopper, Builder, Restocker, Marketing), berita event Triathlon VOL.01, cek keaslian E-Certificate dengan kode, peluang kemitraan (investasi, sponsor, partnership), rekrutmen, struktur organisasi, dan lokasi headquarters. Tampilan navy gelap dengan aksen merah-oranye dan mode terang/gelap, mirip website company profile korporat.">
+<meta name="claude:search" content="Website company profile Techart Group, perusahaan multi-sektor bidang Automotive dan Public Service di San Andreas. Memuat layanan (Workshop, Modshopper, Builder, Restocker, Marketing), berita event Triathlon VOL.01, cek keaslian E-Certificate dengan kode atau nama, peluang kemitraan (investasi, sponsor, partnership), rekrutmen, struktur organisasi, dan lokasi headquarters. Tampilan navy gelap dengan aksen merah-oranye dan mode terang/gelap, mirip website company profile korporat.">
 <meta name="theme-color" content="#0a0f1c">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Techart Group">
@@ -104,11 +104,13 @@ footer a:hover{color:var(--org)}
 .dk .eyebrow{color:var(--org)}
 .dk .sub{color:#b4bdd3}
 .ck{display:flex;gap:10px;margin-top:22px;flex-wrap:wrap}
-.ck input{flex:1;min-width:210px;padding:13px 16px;border-radius:10px;border:1.5px solid #3a4768;background:#0f1730;color:#fff;font-size:16px;letter-spacing:.06em;text-transform:uppercase;font-family:inherit}
+.ck input{flex:1;min-width:210px;padding:13px 16px;border-radius:10px;border:1.5px solid #3a4768;background:#0f1730;color:#fff;font-size:16px;font-family:inherit}
 .ck input::placeholder{color:#8d99b5;text-transform:none;letter-spacing:0}
 .ck button{border:0;cursor:pointer;font-family:inherit}
 .res{margin-top:16px;border-radius:12px;padding:16px 18px;background:#0f1730;border:1px solid #26314d}
 .res:empty{display:none}
+.res+.res{margin-top:12px}
+
 .res.ok{border-color:#2e9d62}.res.no{border-color:#c4413a}
 .res b{display:block;font-size:17px}
 .res p{color:#b4bdd3;font-size:14px;margin-top:4px}
@@ -208,8 +210,8 @@ footer a:hover{color:var(--org)}
 
 <section class="dk" id="sertifikat"><div class="w">
 <span class="eyebrow">Verifikasi</span><h2>Cek E-Certificate</h2>
-<p class="sub">Masukkan kode yang tertera di E-Certificate Techart Group untuk memastikan keasliannya.</p>
-<div class="ck"><input id="cki" type="text" maxlength="40" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="Contoh: TG-TRI01-0001" aria-label="Kode sertifikat"><button class="btn g" id="ckb">Cek Sertifikat</button></div>
+<p class="sub">Cari berdasarkan kode atau nama penerima untuk memastikan keaslian E-Certificate Techart Group.</p>
+<div class="ck"><input id="cki" type="text" maxlength="40" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="Kode atau nama, contoh: 0112" aria-label="Kode atau nama penerima"><button class="btn g" id="ckb">Cek Sertifikat</button></div>
 <div class="res" id="ckr" aria-live="polite"></div>
 </div></section>
 
@@ -308,16 +310,19 @@ bt.addEventListener('click',function(){Array.prototype.forEach.call(nf.children,
 draw(list,'')}
 fetch('berita.json',{cache:'no-cache'}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(go).catch(function(){go(def)});
 var ci=document.getElementById('cki'),cb=document.getElementById('ckb'),cr=document.getElementById('ckr');
-function show(cls,t,rows,note){cr.className='res '+cls;cr.textContent='';cr.appendChild(el('b','',t));if(note)cr.appendChild(el('p','',note));
-if(rows){var dl=el('dl');rows.forEach(function(r){if(!r[1])return;dl.appendChild(el('dt','',r[0]));dl.appendChild(el('dd','',r[1]))});cr.appendChild(dl)}}
-function norm(s){return String(s||'').toUpperCase().replace(/\s+/g,'')}
-function check(){var k=norm(ci.value);if(!k){show('no','Masukkan kode sertifikat terlebih dahulu.');return}
-show('','Memeriksa...');
+function msg(cls,t,note){cr.className='';cr.textContent='';var d=el('div','res '+cls);d.appendChild(el('b','',t));if(note)d.appendChild(el('p','',note));cr.appendChild(d)}
+function norm(s){return String(s||'').toUpperCase().replace(/\s+/g,'').replace(/^TG-?/,'')}
+function nm(s){return String(s||'').toLowerCase().replace(/\s+/g,' ').trim()}
+function card(x){var d=el('div','res ok');d.appendChild(el('b','','Sertifikat Valid \u2714'));
+var dl=el('dl');[['Nama',x.nama],['Peringkat',x.peringkat],['Event',x.event],['Tanggal',fmt(x.tanggal)],['Kode',x.kode]].forEach(function(r){if(!r[1])return;dl.appendChild(el('dt','',r[0]));dl.appendChild(el('dd','',String(r[1])))});d.appendChild(dl);return d}
+function check(){var raw=ci.value.trim();if(!raw){msg('no','Masukkan kode atau nama terlebih dahulu.');return}
+msg('','Memeriksa...');
 fetch('sertifikat.json',{cache:'no-cache'}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){
-var f=(Array.isArray(d)?d:[]).filter(function(x){return x&&norm(x.kode)===k})[0];
-if(f)show('ok','Sertifikat Valid \u2714',[['Nama',f.nama],['Peringkat',f.peringkat],['Event',f.event],['Tanggal',fmt(f.tanggal)]]);
-else show('no','Kode tidak ditemukan','','Periksa kembali penulisan kode, atau hubungi admin Techart Group di Discord.')
-}).catch(function(){show('no','Daftar sertifikat belum dapat dimuat.','','Coba lagi sebentar lagi.')})}
+var list=Array.isArray(d)?d:[],k=norm(raw),n=nm(raw);
+var hit=list.filter(function(x){return x&&((k&&norm(x.kode)===k)||(n.length>=3&&nm(x.nama).indexOf(n)>-1))});
+if(!hit.length){msg('no','Data tidak ditemukan','Periksa kembali penulisan kode atau nama, atau hubungi admin Techart Group di Discord.');return}
+cr.className='';cr.textContent='';hit.slice(0,10).forEach(function(x){cr.appendChild(card(x))})
+}).catch(function(){msg('no','Daftar sertifikat belum dapat dimuat.','Coba lagi sebentar lagi.')})}
 cb.addEventListener('click',check);ci.addEventListener('keydown',function(e){if(e.key==='Enter')check()});
 })();
 </script>
