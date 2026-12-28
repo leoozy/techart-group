@@ -1,0 +1,283 @@
+{
+  "judul": "Live Bracket",
+  "event": "",
+  "diperbarui": "",
+  "catatan": "1A = peringkat 1 Grup A. Lolos: grup 3 teratas; heat 2 teratas + 2 peringkat ke-3 tercepat; semifinal 2 teratas.",
+  "fase": [
+    {
+      "nama": "Fase Grup",
+      "blok": [
+        {
+          "nama": "Grup A",
+          "slot": [
+            {
+              "label": "A1",
+              "nama": "",
+              "lolos": false
+            },
+            {
+              "label": "A2",
+              "nama": "",
+              "lolos": false
+            },
+            {
+              "label": "A3",
+              "nama": "",
+              "lolos": false
+            },
+            {
+              "label": "A4",
+              "nama": "",
+              "lolos": false
+            }
+          ]
+        },
+        {
+          "nama": "Grup B",
+          "slot": [
+            {
+              "label": "B1",
+              "nama": "",
+              "lolos": false
+            },
+            {
+              "label": "B2",
+              "nama": "",
+              "lolos": false
+            },
+            {
+              "label": "B3",
+              "nama": "",
+              "lolos": false
+            },
+            {
+              "label": "B4",
+              "nama": "",
+              "lolos": false
+            }
+          ]
+        },
+        {
+          "nama": "Grup C",
+          "slot": [
+            {
+              "label": "C1",
+              "nama": "",
+              "lolos": false
+            },
+            {
+              "label": "C2",
+              "nama": "",
+              "lolos": false
+            },
+            {
+              "label": "C3",
+              "nama": "",
+              "lolos": false
+            },
+            {
+              "label": "C4",
+              "nama": "",
+              "lolos": false
+            }
+          ]
+        },
+        {
+          "nama": "Grup D",
+          "slot": [
+            {
+              "label": "D1",
+              "nama": "",
+              "lolos": false
+            },
+            {
+              "label": "D2",
+              "nama": "",
+              "lolos": false
+            },
+            {
+              "label": "D3",
+              "nama": "",
+              "lolos": false
+            },
+            {
+              "label": "D4",
+              "nama": "",
+              "lolos": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nama": "Play Off",
+      "blok": [
+        {
+          "nama": "Heat 1",
+          "slot": [
+            {
+              "label": "1A",
+              "nama": "",
+              "lolos": false
+            },
+            {
+              "label": "2B",
+              "nama": "",
+              "lolos": false
+            },
+            {
+              "label": "3C",
+              "nama": "",
+              "lolos": false
+            },
+            {
+              "label": "1D",
+              "nama": "",
+              "lolos": false
+            }
+          ]
+        },
+        {
+          "nama": "Heat 2",
+          "slot": [
+            {
+              "label": "1B",
+              "nama": "",
+              "lolos": false
+            },
+            {
+              "label": "2C",
+              "nama": "",
+              "lolos": false
+            },
+            {
+              "label": "3D",
+              "nama": "",
+              "lolos": false
+            },
+            {
+              "label": "2A",
+              "nama": "",
+              "lolos": false
+            }
+          ]
+        },
+        {
+          "nama": "Heat 3",
+          "slot": [
+            {
+              "label": "1C",
+              "nama": "",
+              "lolos": false
+            },
+            {
+              "label": "2D",
+              "nama": "",
+              "lolos": false
+            },
+            {
+              "label": "3A",
+              "nama": "",
+              "lolos": false
+            },
+            {
+              "label": "3B",
+              "nama": "",
+              "lolos": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nama": "Semifinal",
+      "blok": [
+        {
+          "nama": "SF1",
+          "slot": [
+            {
+              "label": "",
+              "nama": "",
+              "lolos": false
+            },
+            {
+              "label": "",
+              "nama": "",
+              "lolos": false
+            },
+            {
+              "label": "",
+              "nama": "",
+              "lolos": false
+            },
+            {
+              "label": "",
+              "nama": "",
+              "lolos": false
+            }
+          ]
+        },
+        {
+          "nama": "SF2",
+          "slot": [
+            {
+              "label": "",
+              "nama": "",
+              "lolos": false
+            },
+            {
+              "label": "",
+              "nama": "",
+              "lolos": false
+            },
+            {
+              "label": "",
+              "nama": "",
+              "lolos": false
+            },
+            {
+              "label": "",
+              "nama": "",
+              "lolos": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nama": "Final",
+      "blok": [
+        {
+          "nama": "Perebutan juara",
+          "slot": [
+            {
+              "label": "",
+              "nama": "",
+              "lolos": false
+            },
+            {
+              "label": "",
+              "nama": "",
+              "lolos": false
+            },
+            {
+              "label": "",
+              "nama": "",
+              "lolos": false
+            },
+            {
+              "label": "",
+              "nama": "",
+              "lolos": false
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "juara": {
+    "1": "",
+    "2": "",
+    "3": ""
+  }
+}
