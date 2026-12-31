@@ -1,0 +1,192 @@
+{
+  "judul": "SAMC Standing",
+  "musim": "",
+  "ronde": "Scotland GP // Round 7",
+  "diperbarui": "",
+  "tim": [
+    {
+      "id": "snr",
+      "nama": "Schnellster Team Nocturn",
+      "warna": "#1d6fe1"
+    },
+    {
+      "id": "cadillac",
+      "nama": "Cadillac Immersive GT",
+      "warna": "#6b7280"
+    },
+    {
+      "id": "nero-velocita",
+      "nama": "Techart Nero Velocita",
+      "warna": "#d11f2a"
+    },
+    {
+      "id": "holywings",
+      "nama": "Techart Team Holywings",
+      "warna": "#2646a8"
+    },
+    {
+      "id": "forza-torro-rosso",
+      "nama": "Forza Torro Rosso",
+      "warna": "#e0301e"
+    },
+    {
+      "id": "parabolica",
+      "nama": "Scuderia Parabolica",
+      "warna": "#b88a00"
+    },
+    {
+      "id": "apex-kinetic",
+      "nama": "Apex Kinetic Nexus",
+      "warna": "#2a8f7a"
+    },
+    {
+      "id": "amg-apex",
+      "nama": "AMG Petronas Apex GP",
+      "warna": "#008f8a"
+    },
+    {
+      "id": "panoramic",
+      "nama": "Panoramic AutoWorks",
+      "warna": "#c0392b"
+    },
+    {
+      "id": "rosa-gazelle",
+      "nama": "Rasscase Rosa Gazelle",
+      "warna": "#1f6b3a"
+    }
+  ],
+  "driver": [
+    {
+      "id": "shi",
+      "kode": "SHI",
+      "nama": "Nieekie Shikoku",
+      "negara": "",
+      "tim": "",
+      "poin": 96
+    },
+    {
+      "id": "rob",
+      "kode": "ROB",
+      "nama": "Jimmy Robinson",
+      "negara": "USA",
+      "tim": "",
+      "poin": 80
+    },
+    {
+      "id": "dic",
+      "kode": "DIC",
+      "nama": "Chevaliez Dickett",
+      "negara": "USA",
+      "tim": "",
+      "poin": 56
+    },
+    {
+      "id": "ric",
+      "kode": "RIC",
+      "nama": "Matias Ricardo",
+      "negara": "MEX",
+      "tim": "",
+      "poin": 45
+    },
+    {
+      "id": "joh",
+      "kode": "JOH",
+      "nama": "Cleon John",
+      "negara": "USA",
+      "tim": "",
+      "poin": 42
+    },
+    {
+      "id": "mik",
+      "kode": "MIK",
+      "nama": "Sai Mikazumi",
+      "negara": "JPN",
+      "tim": "",
+      "poin": 29
+    },
+    {
+      "id": "wer",
+      "kode": "WER",
+      "nama": "Karsten Werner",
+      "negara": "GER",
+      "tim": "",
+      "poin": 28
+    },
+    {
+      "id": "mor",
+      "kode": "MOR",
+      "nama": "Lando Moraes",
+      "negara": "ESP",
+      "tim": "",
+      "poin": 28
+    },
+    {
+      "id": "jos",
+      "kode": "JOS",
+      "nama": "Tacito Jose",
+      "negara": "MEX",
+      "tim": "",
+      "poin": 24
+    },
+    {
+      "id": "yam",
+      "kode": "YAM",
+      "nama": "Kudo Yamazaki",
+      "negara": "JPN",
+      "tim": "",
+      "poin": 23
+    },
+    {
+      "id": "mog",
+      "kode": "MOG",
+      "nama": "John Morgan",
+      "negara": "USA",
+      "tim": "",
+      "poin": 23
+    },
+    {
+      "id": "ste",
+      "kode": "STE",
+      "nama": "Lucien Steinhausser",
+      "negara": "USA",
+      "tim": "",
+      "poin": 22
+    },
+    {
+      "id": "nat",
+      "kode": "NAT",
+      "nama": "Darren Nathaniel",
+      "negara": "USA",
+      "tim": "",
+      "poin": 21
+    },
+    {
+      "id": "dra",
+      "kode": "DRA",
+      "nama": "Orlando Draco",
+      "negara": "GER",
+      "tim": "",
+      "poin": 18
+    },
+    {
+      "id": "jas",
+      "kode": "JAS",
+      "nama": "Bobby Jasper",
+      "negara": "USA",
+      "tim": "",
+      "poin": 15
+    }
+  ],
+  "poin_tim": {
+    "snr": 136,
+    "cadillac": 129,
+    "nero-velocita": 74,
+    "holywings": 63,
+    "forza-torro-rosso": 60,
+    "parabolica": 52,
+    "apex-kinetic": 38,
+    "amg-apex": 31,
+    "panoramic": 24,
+    "rosa-gazelle": 2
+  }
+}
