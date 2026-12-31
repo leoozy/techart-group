@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Techart Group | Automotive & Public Service</title>
 <meta name="description" content="Techart Group adalah Multi-Sector Business Enterprise di San Andreas dengan fokus Automotive dan Public Service. Lihat layanan, event Triathlon VOL.01, dan rekrutmen.">
-<meta name="claude:search" content="Website company profile Techart Group, perusahaan multi-sektor bidang Automotive dan Public Service di San Andreas. Memuat layanan (Workshop, Modshopper, Builder, Restocker, Marketing), berita event Triathlon VOL.01, bracket turnamen live yang diperbarui otomatis, cek keaslian E-Certificate dengan kode atau nama, peluang kemitraan (investasi, sponsor, partnership), rekrutmen, struktur organisasi, dan lokasi headquarters. Tampilan navy gelap dengan aksen merah-oranye dan mode terang/gelap, mirip website company profile korporat.">
+<meta name="claude:search" content="Website company profile Techart Group, perusahaan multi-sektor bidang Automotive dan Public Service di San Andreas. Memuat layanan (Workshop, Modshopper, Builder, Restocker, Marketing), berita event Triathlon VOL.01, klasemen live SAMC (Driver Standing dan Team Standing), bracket turnamen live yang diperbarui otomatis, cek keaslian E-Certificate dengan kode atau nama, peluang kemitraan (investasi, sponsor, partnership), rekrutmen, struktur organisasi, dan lokasi headquarters. Tampilan navy gelap dengan aksen merah-oranye dan mode terang/gelap, mirip website company profile korporat.">
 <meta name="theme-color" content="#0a0f1c">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Techart Group">
@@ -32,7 +32,7 @@ nav .w{display:flex;align-items:center;justify-content:space-between;height:64px
 .br{display:flex;align-items:center;gap:10px;color:#fff;font-weight:800;letter-spacing:.14em;font-size:15px;text-decoration:none}
 .br img{width:38px;height:38px;border-radius:9px}
 .br small{display:block;font-size:9px;letter-spacing:.4em;color:#9aa6c0;font-weight:600}
-.menu a{color:#d5dbea;text-decoration:none;font-size:13.5px;font-weight:600;margin:0 8px}
+.menu a{color:#d5dbea;text-decoration:none;font-size:13px;font-weight:600;margin:0 8px}
 .menu a:hover{color:var(--org)}
 .btn{display:inline-block;padding:11px 20px;border-radius:8px;font-weight:700;font-size:14px;text-decoration:none}
 .g{background:var(--btn);color:#fff}
@@ -112,6 +112,7 @@ footer a:hover{color:var(--org)}
 .cta{position:relative}
 .cta::before{content:"";position:absolute;left:0;right:0;top:0;height:8px;background:repeating-linear-gradient(135deg,#d6202a 0 14px,#fff 14px 28px)}
 .bk{background:linear-gradient(135deg,#0a0f1c 0%,#2a0a12 100%);color:#fff}
+.bk .w{max-width:1420px}
 .bk .eyebrow{color:var(--org)}
 .bk .sub{color:#b4bdd3}
 .btop{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:18px}
@@ -152,6 +153,45 @@ footer a:hover{color:var(--org)}
 .bke textarea{width:100%;background:#0a0f1c;color:#d5dbea;border:1px solid #26314d;border-radius:8px;padding:10px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12px}
 .bbar{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
 .bbar .btn{border:0;cursor:pointer;font-family:inherit}
+.sm{background:linear-gradient(135deg,#7a0a12 0%,#c4161c 52%,#5e0810 100%);color:#fff;position:relative;overflow:hidden}
+.sm::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(115deg,rgba(255,255,255,.05) 0 2px,transparent 2px 34px);pointer-events:none}
+.sm .w{position:relative}
+.sm .eyebrow{color:#fff0d8}
+.sm .live{color:#fff}.sm .live::before{background:#fff}
+.sm .bmeta{color:#ffe9e6}
+.sm .bbtn{border-color:#ffb3ad}
+.spn{display:flex;align-items:center;gap:12px;margin-top:6px;color:#ffe9e6;font-size:14px;flex-wrap:wrap}
+.spn img{height:44px;width:auto}
+.spn b{color:#fff}
+.tb{display:flex;gap:8px;margin-top:20px;flex-wrap:wrap}
+.tb button{cursor:pointer;font-family:inherit;font-size:14px;font-weight:700;padding:10px 20px;border-radius:99px;border:1.5px solid #ffb3ad;background:transparent;color:#fff}
+.tb button[aria-selected="true"]{background:#fff;color:#9c1118;border-color:#fff}
+.stb{margin-top:16px;background:rgba(10,5,6,.88);border-radius:16px;padding:8px 18px 14px;box-shadow:0 18px 50px rgba(0,0,0,.35)}
+.sh,.sr{display:grid;grid-template-columns:44px 1.5fr .7fr 1.3fr 76px;gap:10px;align-items:center}
+.sh.t,.sr.t{grid-template-columns:44px 1fr 76px}
+.sh{font-size:12px;letter-spacing:.1em;color:#d6cccc;padding:12px 0 12px 12px;border-bottom:2px solid #5a4a4c}
+.sh .cn{font-weight:400;color:inherit}
+.sh span:last-child,.sr .pt{text-align:right}
+.sr{padding:9px 0 9px 8px;border-left:4px solid transparent;border-bottom:1px solid #2c2224;min-height:62px}
+.sr.p1{border-left-color:#ffd400}.sr.p2{border-left-color:#cfd3da}.sr.p3{border-left-color:#d28a54}
+.sr .ps{font-weight:800;font-size:16px}
+.sr .pt{font-weight:800;font-size:18px}
+.scd,.sct{display:flex;align-items:center;gap:12px;min-width:0}
+.dn{display:flex;flex-direction:column;min-width:0}
+.dn b{font-size:16px}
+.dn small{color:#cfc5c5;font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sct>span:last-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:600}
+.cn{color:#e3dada;font-weight:600}
+.av2{width:42px;height:42px;border-radius:50%;flex:none;display:grid;place-items:center;font-weight:800;font-size:13px;color:#fff;overflow:hidden;border:2px solid rgba(255,255,255,.4)}
+.av2.sm2{width:30px;height:30px;font-size:10px}
+.av2.lg{width:48px;height:48px}
+.av2 img{width:100%;height:100%;object-fit:cover;display:block}
+.pin{width:78px;background:#fff;color:#111;border:0;border-radius:6px;padding:5px 7px;font:inherit;font-size:16px;font-weight:700;text-align:right}
+.smn{color:#d6cccc;font-size:13px;margin-top:12px}
+@media(max-width:600px){.sh,.sr{grid-template-columns:34px 1.4fr 1.2fr 58px;gap:8px}.sh .cn,.sr .cn{display:none}.sh.t,.sr.t{grid-template-columns:34px 1fr 58px}.stb{padding:6px 12px 12px}.dn small{display:none}.av2{width:36px;height:36px}.pin{width:62px}}
+.stb.noteam .sh,.stb.noteam .sr{grid-template-columns:44px 1.6fr .8fr 76px}
+.stb.noteam .sct,.stb.noteam .sh span:nth-child(4){display:none}
+@media(max-width:600px){.stb.noteam .sh,.stb.noteam .sr{grid-template-columns:34px 1.6fr .9fr 58px}.stb.noteam .sh .cn,.stb.noteam .sr .cn{display:block}.stb.noteam .dn small{display:block;white-space:normal;overflow:visible}}
 .ck{display:flex;gap:10px;margin-top:22px;flex-wrap:wrap}
 .ck input{flex:1;min-width:210px;padding:13px 16px;border-radius:10px;border:1.5px solid #3a4768;background:#0f1730;color:#fff;font-size:16px;font-family:inherit}
 .ck input::placeholder{color:#8d99b5;text-transform:none;letter-spacing:0}
@@ -191,7 +231,7 @@ footer a:hover{color:var(--org)}
 .rv{transform:translateY(24px);transition:transform .6s ease}
 .rv.in{transform:none}
 @media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
-@media(max-width:1060px){.hb{display:grid;place-items:center}.nbtn{display:none}.menu{display:none;position:absolute;top:64px;left:0;right:0;background:var(--navy);padding:6px 20px 14px;border-bottom:1px solid #1f2940;flex-direction:column}.menu.open{display:flex}.menu a{margin:0;padding:13px 0;border-bottom:1px solid #1f2940}}
+@media(max-width:1100px){.hb{display:grid;place-items:center}.nbtn{display:none}.menu{display:none;position:absolute;top:64px;left:0;right:0;background:var(--navy);padding:6px 20px 14px;border-bottom:1px solid #1f2940;flex-direction:column}.menu.open{display:flex}.menu a{margin:0;padding:13px 0;border-bottom:1px solid #1f2940}}
 </style>
 </head>
 <body>
@@ -199,7 +239,7 @@ footer a:hover{color:var(--org)}
 <div class="xmas">🎄 Selamat Natal &amp; Tahun Baru dari Techart Group ❄️</div>
 <nav><div class="w">
 <a class="br" href="#beranda"><img alt="Logo Techart Group" src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAUDBAQEAwUEBAQFBQUGBwwIBwcHBw8LCwkMEQ8SEhEPERETFhwXExQaFRERGCEYGh0dHx8fExciJCIeJBweHx7/2wBDAQUFBQcGBw4ICA4eFBEUHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh7/wAARCACgAKADASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwDFWpVqJalWvhmf1DIlSpVqJKlWoZhIlXpUidqjXpUidqhmMiVKlWokqVahmEiRKlWokqVKlmEiValWolqVahmEiValXvUS1KtQzGRIlSrUSVKtQzCRKlSJUaVIlQzCRMtSLUa9akSpZhI8kWpVqJalWvZZ97IlSpVqJKlWoZhIlXpUidqjXpUidqhmMiVKlWokqVahmEiRKlSokqVKlmEiValWolqVahmEiValWolqVahmMiRKlWokqVahmEiVKkSo0qRKhmEiZakSo1qRalmEjyRalWolqVa9ln3siVKlWokqVahmEiVelSJ2qNelSJ2qGYyJUqVaiSpVqGYSJEqVaiSpUqWYSJVqVaiWpVqGYSJVqVaiWpVqGYyJEqVaiSpVqGYSJUqRKjSpEqGYSJl61ItRrUiVLMJHki1KtRLUq17LPvZEqVKtRJUq1DMJEq9KkTtUJZUQu7BVUZJJ4ArP/wCEj0hf+Xhjj0jb/CpZCpzn8KbNtKlWucbxdosf3ppfwiNN/wCE40Bes0//AH5NTyyeyMKlOcd0dSlSpXHn4g+G4xlprnH/AFxNIvxK8LZ4nuT9IDR7Go/ss4p1IJ2bR2y1KtcdD8QvDcn3ZLo/9sDVuPxxoTDcGucepi/+vWcoSW6KjQq1fgjc6talWufPinR4tNXUbmeS2t3OIzLGQ0nuq9SPfpWcvxM8Glyiam7kHHy28n+FOnhq1W/JFs8vF4qjhUnXko32udqlSrXL2Pjbw5df6m8c59YXH9K3LPVdPuAPKulP1Vv8Kp5fiv8An2/uPOlnGAf/AC+j96NFKkSoLeWKZd0EqyoDjcoOM/iOanSuKcXCTjJao6IzjUipRd0yZetSLUa9akWs2ZyPJFqVaiWpVr2WfeyJUqUcDOCfpUSVKtQzCRzXiGbxDeD7PZaFMYO5e4jTd+GTxWAdI8Vt08Pr+N6lekr0qRO1NzX8q/H/ADMY1cRTVoVWl6R/WLPLn8OeLJP+YJEPreJWPr3h/wAU6faG6vYba1hztG2QMxPpXtyV558UNUt2uUtpJ1SG3GWyeCxrSlVfNZRX4nPVp1MQmqlV2XXRfkkeZw2VxcP+8ZnPua6TQPC17fBza2ks4jO12UDAOM4ySBnHasi21b7VeJa6XbmV2YKrEfeJOAAPc4r3/wAMaYuj6LbWAYO8a5lf+/IeWb8STXRiatSC97S/Q8zCrCRd6Hvtbt7fLv67aHkl54T8ZmTy9O0b7PEp5llkjLN+GcAVblK+FoVTUGXWtW67NoW3tz9MfOfrx7V7NfSW2l6I+s6hNHBCpKwmRgqlscnnrjP549K8M1PWoPEHiOLTNCgNxcXUwjWZ1IUE9Wx1IAye3SvQwWDjVoqrWSS/rVvc+Nz3ifF0sW8PhJtvZ66X7KO3lqn9+pSurLxX4ule9Npe3MJbaxjUsMjtn+grW0bwZeQkfaNG1QY9LUmvatHsINM0uGxthtgtowu4j06k+5PP1NYWo6/rMd2yWVnamIHCmRWLEe+GFPB4rEVU1hqaUF3uednOEwtOpGeYV5SqtapW0+XRdvyMfRNGtbdl83TtXT/txc11thp32mTbHFcW1io+YyoY5Zj6AdVX1PU9sDk58fiW8tYTPqp021hHV33KP1aqUXxPstR1ODRPDeljUr+4bYs8heOCP1cjO5gBk9unWtcT/aEqTXuxXe7PNwayeFaLXPN9E0tX06noEKqiKiKqqowqqMAD0qZOlRRAhAGbcQOTjGalTpXxLP0Z7Ey1IlRr1qRahmMjyRalWolqVa9ln3siVKlWokqVahmEiVelSJ2qNelSJ2qGYyM/xTqyaLoVxfEjeq7Yh6selfPeoLe6lePd6jcn52LEuf5CvTfifqi3E/2cP+4tuuP4m/zxXn9rYT3sjXEkbH+6oH5AV6WCapxcjws4w0q0oUrX626er/rudr8FtCt7nVn1NYyYLL7rMPvykcfkMn8RXsq47sFA5JJwAPU1h+C9GTQvD1tp4A8wDfMR/FI3Lf4fQCl8Z2+q3Ogzx6TKVl2kSRBRmaMj5lB7Njp69O9cspRr4lKb92/4GVVVcLgZSowvNJtJd/8AgfieS/EvX7nxJrTEyyNZW37q0jJ4VB3x2JOSfrWr8EodJsNWu9Q1KeOC5SMJbeYcDB+8QfXgD6E1Bp2k6SrBp74D1BhfI+o210dpH4UtYfOlvJH2DO2OzlZm9gNtfXV6UKtF0r2T7H47g8RWw2JWJ5OaSd9b79/1O8uhoOrhVuJ4bhR0UTkD8gQKhn8KeFY7aS5l0m28tFLFizY498155eeNZEYw+H9AubZeguLy1dm+oQDA/En6U/ThcatcLNrmt3T+0kEu1fooXArzYZXThZKrK3a57dXiGtVbbw0bvry3Zzes6c+r6mxtoPKt1YrDEvRFzXp3wa8KxaVYPrMsY+0Xa7YSR92LPX/gRGfoBVyz0fRriGKy0yc3BkP+lSCJ08uIdRlgOW+7x2ye1dpEqoioihVUYAA4Armz3HJQWHg99/TsdPC+VuU3i6q20Xr1f9foTJUiVGlSJXybPt5Ey1ItRrUiVLMJHki1KtRLUq17LPvZEqVKtRJVi3keGaOaMgPGwZcqCMg5HB4NQc879Cwlpd4H+iXH/fpv8Kf9muUUu9tMqjqWjIAr1jwB4z8TP4X8SeI9Y1aS5hsrcRWqOiAGduh4Azj5fzqt8LNe8R+LPFUdlrWrSXljbRm6e3cIolZcbBwBn5iDj2rtWFpycEpO8ttP+CfK1c5xdNVpzpx5aW7Unrpey93fVb21Z5IfC2nSsZJPDsEjMclmswSf0qW38O6db3CeTodvFMDuTbagMMdxxmvoeBfF8luZbz/hK0unyzR25shEpJJCrkk4HAyayPDieL5/CesazbOb3xLPdCzV98bNbxRn5gD93ru6deDWksC72vL7u3z3PMjxEmnPkhul8fVvdvl2WrbPJVtbr/n1n/79N/hTvKlQbnikUZxkqQM+leiahc/F3TrGa9vrm5ht4V3O7PBgCr/jC48P2Gh6P4d8Rvq810kP2yc2jJ80smSxct1OS351zPBRs221b+ZW/X1On+2qnPCKjGfM38Eua1ldvZeX3nmESyPnYrtgZO0E4FSxB3YKgZj6AZNem6NaaZB4E1C68KW2ptdaxINPhW6ZC567iNvRcbsk+lWNBtX8H26yaVp41N4ZB/bGojGyJB9+OPJycDkkenPoEsub5W5aWu2tfu79/JHPVz+K51GHvJ2Sbte29+2ui3u9EeXRh3YKgZiTwByTVlbe6/595/8Av2a9Bj8MLpnjfV9QW+msNPsrc3sNxAqsQr5+VdwI/vj8BW54V1iLWLh2s/FWt3EtsPNNpLBCjTKOoXjn060U8tvLlnKzu7ba2+aMMTn1oe0ow5opJt66X1s7Ra7dTySKKZywWKRivUBScVOttc/8+83/AH7NdLN4q1678VXS6RLJp5vrpUEPlruB4Qbsjrxz+NbXxA8XazY+I207TNReKK2iSOQhVO98ZJOR7gVz/VqHJKbm7J22Wu+2vkaSxuLdSFNU43kr/E9Nt/d7uyscAAQSGBBHUEVInSmtI8sjSyMXd2LMxOSSeppydK82W56DvbUmXrUi1GtSLUMxkeSLUq1EtSrXss+9kSpUq1ElSrUMwkTIzbNu5tvUrnipImZWDKxU+oODUS9KkTtUtmEkjf8AC8Fre3Fx/aOoNEsUQaNDdCHzWLAY3NkDAJb3xik8QRWVjq0lvpN20tsqqd6S7gWIyRkAA46f1rGSpVpup7nLbXuee8M1WdTmdrbdP6/zOtls/DaaFI51a4n1CO1RzGs3DTNzgArghc4ODms7w9bWd7eSjUbkIqQM6K04jMrjACb2yB1z+FY6VKtKVVOSfKtDljhJQhKPO2317ehta7FY2stqmnXDkmHdOi3IlWNyx+VXUAH5cE/Wr1np+nmzs7ibVFWE28kl3GtyocOC22NU65OFycEfNXOLUq1HtVzN2Mp4aXs1BTd1177/AOehqaEltc6jHHqd48FoFZpW38kKpIUdeScDp3qXVhpcc0P9kS3DDZ+9ZycBsn7pwDjGOorKFTLWXtPc5bfPqRKh+85+Z27dCVCd27cc9c55qQEk5JJJ7mokqVawYSRKlSJUaVIlQzGRMvWpEqNetSLUswkeSLUq1EtSrXss+9kSpUq1ElSrUMwkSr0qRO1Rr0qRO1QzGRKlSrUSVKtQzCRIlSrUSVKlSzCRKtSrUS1KtQzCRKtSr3qJalWoZjIkSpVqJKlWoZhIlSpEqNKkSoZhImWpFqNetSJUswkeSLUq1EtSrXss+9kSpUq1ElSrUMwkSr0qRO1Rr0qRO1QzGRKlSrUSVKtQzCRIlSpUSVKlSzCRKtSrUS1KtQzCRKtSrUS1KtQzGRIlSrUSVKtQzCRKlSJUaVIlQzCRMtSJUa1ItSzCR//Z"><svg class="hat" viewBox="0 0 40 34" aria-hidden="true"><path d="M4 30C6 10 18 2 34 6C28 12 28 22 36 30Z" fill="#d6202a"/><rect x="2" y="26" width="36" height="8" rx="4" fill="#fff"/><circle cx="34" cy="7" r="5" fill="#fff"/></svg><span>TECHART<small>GROUP</small></span></a>
-<div class="menu" id="mn"><a href="#beranda">Beranda</a><a href="#tentang">Tentang Kami</a><a href="#layanan">Layanan</a><a href="#berita">Berita</a><a href="#bracket">Bracket</a><a href="#rekrutmen">Rekrutmen</a><a href="#sertifikat">Sertifikat</a><a href="#struktur">Struktur</a><a href="#hq">HQ</a></div>
+<div class="menu" id="mn"><a href="#beranda">Beranda</a><a href="#tentang">Tentang</a><a href="#layanan">Layanan</a><a href="#berita">Berita</a><a href="#samc">Standing</a><a href="#bracket">Bracket</a><a href="#rekrutmen">Rekrutmen</a><a href="#sertifikat">Sertifikat</a><a href="#struktur">Struktur</a><a href="#hq">HQ</a></div>
 <div class="nr"><button class="ib" id="sn" aria-label="Hidupkan atau matikan salju" aria-pressed="true">❄</button><button class="ib" id="tg" aria-label="Ganti tema terang atau gelap">◐</button><a class="btn g nbtn" href="https://discord.gg/H3q8pWd6Pk" target="_blank" rel="noopener">Gabung Discord</a><button class="ib hb" id="hb" aria-label="Buka menu" aria-expanded="false">☰</button></div>
 </div></nav>
 <main>
@@ -251,6 +291,21 @@ footer a:hover{color:var(--org)}
 <div class="news"><div class="bn" role="img" aria-label="Panggung Triathlon Event Techart Group"></div>
 <div class="tx"><span class="badge">EVENT</span><h3>Techart Group Hadirkan Event Triathlon VOL.01</h3><div class="meta"><span>📅 11 Desember 2026</span><span>📍 Techart Triforce Circuit, Las Venturas (Rockshore West)</span></div><div class="cd" id="cd"><div><b>--</b><span>Hari</span></div></div><div class="prize"><small>Prizepool</small>$150.000 UIC + 30K OOC + E-Certificate</div><p>Techart Group mengajak masyarakat San Andreas untuk meramaikan Triathlon VOL.01 yang menguji ketangguhan dan semangat para peserta. Pantau informasi terbaru di Discord dan TikTok Techart Group.</p><div class="ct"><a class="btn g" href="https://discord.gg/H3q8pWd6Pk" target="_blank" rel="noopener">Info Selengkapnya →</a><a class="btn" style="border:1.5px solid var(--softline);color:var(--ink)" href="https://tiktok.com/@techartgroup.ssrp" target="_blank" rel="noopener">TikTok Techart</a></div></div></div>
 <div id="nw" hidden><h3 style="margin-top:34px;font-size:18px">Berita Lainnya</h3><div class="fl" id="nf"></div><div class="nl" id="nl"></div></div>
+</div></section>
+
+<section class="sm" id="samc"><div class="w">
+<span class="eyebrow">Live Standing</span><h2 id="smh">SAMC Standing</h2>
+<div class="spn"><img id="sml" alt="Logo SAMC" hidden><span>Techart Group bekerja x <b>San Andreas Motorsport Championship (SAMC)</b></span></div>
+<div class="btop"><span class="live">LIVE</span><span class="bmeta" id="smr"></span><span class="bmeta" id="smu"></span><button class="bbtn" id="sme" type="button" aria-pressed="false" hidden>Mode Edit (Admin)</button></div>
+<div class="tb" role="tablist" aria-label="Pilih klasemen"><button type="button" role="tab" aria-selected="true" data-t="driver">Driver Standing</button><button type="button" role="tab" aria-selected="false" data-t="tim">Team Standing</button></div>
+<div class="stb" id="smb" role="tabpanel"></div>
+<p class="smn" id="smn"></p>
+<div class="bke" id="smk" hidden>
+<b>Mode Edit</b>
+<p>Ubah angka poin tiap driver. Urutan dan poin tim terhitung otomatis. Setelah selesai, ketuk Salin JSON, buka <b>samc.json</b> di GitHub, ketuk ikon pensil, hapus isinya, tempel, lalu Commit changes. Perubahan di mode ini belum tersimpan sebelum JSON ditempel ke GitHub.</p>
+<textarea id="smj" readonly rows="8" aria-label="Isi samc.json"></textarea>
+<div class="bbar"><button class="btn g" id="smc" type="button">Salin JSON</button><button class="bbtn" id="smx" type="button">Reset ke data online</button></div>
+</div>
 </div></section>
 
 <section class="bk" id="bracket"><div class="w">
@@ -321,7 +376,7 @@ footer a:hover{color:var(--org)}
 <footer><div class="w">
 <div class="fg">
 <div><div class="br" style="margin-bottom:10px"><img alt="" src="data:image/jpeg;base64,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"><span>TECHART<small>GROUP</small></span></div><p>Multi-Sector Business Enterprise di bidang Automotive dan Public Service.</p></div>
-<div><h3>Navigasi</h3><a href="#beranda">Beranda</a><a href="#tentang">Tentang Kami</a><a href="#layanan">Layanan</a><a href="#berita">Berita</a><a href="#bracket">Bracket</a><a href="#rekrutmen">Rekrutmen</a><a href="#sertifikat">Cek Sertifikat</a><a href="#kemitraan">Investor &amp; Mitra</a><a href="#struktur">Struktur</a></div>
+<div><h3>Navigasi</h3><a href="#beranda">Beranda</a><a href="#tentang">Tentang Kami</a><a href="#layanan">Layanan</a><a href="#berita">Berita</a><a href="#samc">Standing SAMC</a><a href="#bracket">Bracket</a><a href="#rekrutmen">Rekrutmen</a><a href="#sertifikat">Cek Sertifikat</a><a href="#kemitraan">Investor &amp; Mitra</a><a href="#struktur">Struktur</a></div>
 <div><h3>Layanan</h3><a href="#layanan">Workshop</a><a href="#layanan">Modshopper</a><a href="#layanan">Builder</a><a href="#layanan">Restocker</a><a href="#layanan">Marketing</a></div>
 <div><h3>Kontak</h3><a href="https://discord.gg/H3q8pWd6Pk" target="_blank" rel="noopener">Discord Techart Group</a><a href="https://tiktok.com/@techartgroup.ssrp" target="_blank" rel="noopener">TikTok @techartgroup.ssrp</a><p>Headquarters: Glen Park, Los Santos</p></div>
 </div>
@@ -427,7 +482,7 @@ document.addEventListener('visibilitychange',function(){if(document.hidden)cance
 var bg=document.getElementById('bg');if(!bg)return;
 var bh=document.getElementById('bh'),sv=document.getElementById('bs'),bw=document.getElementById('bw'),up=document.getElementById('bup'),ct=document.getElementById('bct'),ev=document.getElementById('bev'),
 eb=document.getElementById('bed'),pn=document.getElementById('bke'),ta=document.getElementById('bta'),cp=document.getElementById('bcp'),rs=document.getElementById('brs'),sec=document.getElementById('bracket');
-var DEF={"judul": "Live Bracket", "event": "", "diperbarui": "", "catatan": "1A = peringkat 1 Grup A. Lolos: grup 3 teratas; heat 2 teratas + 2 peringkat ke-3 tercepat; semifinal 2 teratas.", "fase": [{"nama": "Fase Grup", "blok": [{"nama": "Grup A", "slot": [{"label": "A1", "nama": "", "lolos": false}, {"label": "A2", "nama": "", "lolos": false}, {"label": "A3", "nama": "", "lolos": false}, {"label": "A4", "nama": "", "lolos": false}]}, {"nama": "Grup B", "slot": [{"label": "B1", "nama": "", "lolos": false}, {"label": "B2", "nama": "", "lolos": false}, {"label": "B3", "nama": "", "lolos": false}, {"label": "B4", "nama": "", "lolos": false}]}, {"nama": "Grup C", "slot": [{"label": "C1", "nama": "", "lolos": false}, {"label": "C2", "nama": "", "lolos": false}, {"label": "C3", "nama": "", "lolos": false}, {"label": "C4", "nama": "", "lolos": false}]}, {"nama": "Grup D", "slot": [{"label": "D1", "nama": "", "lolos": false}, {"label": "D2", "nama": "", "lolos": false}, {"label": "D3", "nama": "", "lolos": false}, {"label": "D4", "nama": "", "lolos": false}]}]}, {"nama": "Play Off", "blok": [{"nama": "Heat 1", "slot": [{"label": "1A", "nama": "", "lolos": false}, {"label": "2B", "nama": "", "lolos": false}, {"label": "3C", "nama": "", "lolos": false}, {"label": "1D", "nama": "", "lolos": false}]}, {"nama": "Heat 2", "slot": [{"label": "1B", "nama": "", "lolos": false}, {"label": "2C", "nama": "", "lolos": false}, {"label": "3D", "nama": "", "lolos": false}, {"label": "2A", "nama": "", "lolos": false}]}, {"nama": "Heat 3", "slot": [{"label": "1C", "nama": "", "lolos": false}, {"label": "2D", "nama": "", "lolos": false}, {"label": "3A", "nama": "", "lolos": false}, {"label": "3B", "nama": "", "lolos": false}]}]}, {"nama": "Semifinal", "blok": [{"nama": "SF1", "slot": [{"label": "", "nama": "", "lolos": false}, {"label": "", "nama": "", "lolos": false}, {"label": "", "nama": "", "lolos": false}, {"label": "", "nama": "", "lolos": false}]}, {"nama": "SF2", "slot": [{"label": "", "nama": "", "lolos": false}, {"label": "", "nama": "", "lolos": false}, {"label": "", "nama": "", "lolos": false}, {"label": "", "nama": "", "lolos": false}]}]}, {"nama": "Final", "blok": [{"nama": "Perebutan juara", "slot": [{"label": "", "nama": "", "lolos": false}, {"label": "", "nama": "", "lolos": false}, {"label": "", "nama": "", "lolos": false}, {"label": "", "nama": "", "lolos": false}]}]}], "juara": {"1": "", "2": "", "3": ""}};
+var DEF={"judul": "SAMC Standing", "musim": "", "ronde": "Scotland GP // Round 7", "diperbarui": "", "tim": [{"id": "snr", "nama": "Schnellster Team Nocturn", "warna": "#1d6fe1"}, {"id": "cadillac", "nama": "Cadillac Immersive GT", "warna": "#6b7280"}, {"id": "nero-velocita", "nama": "Techart Nero Velocita", "warna": "#d11f2a"}, {"id": "holywings", "nama": "Techart Team Holywings", "warna": "#2646a8"}, {"id": "forza-torro-rosso", "nama": "Forza Torro Rosso", "warna": "#e0301e"}, {"id": "parabolica", "nama": "Scuderia Parabolica", "warna": "#b88a00"}, {"id": "apex-kinetic", "nama": "Apex Kinetic Nexus", "warna": "#2a8f7a"}, {"id": "amg-apex", "nama": "AMG Petronas Apex GP", "warna": "#008f8a"}, {"id": "panoramic", "nama": "Panoramic AutoWorks", "warna": "#c0392b"}, {"id": "rosa-gazelle", "nama": "Rasscase Rosa Gazelle", "warna": "#1f6b3a"}], "driver": [{"id": "shi", "kode": "SHI", "nama": "Nieekie Shikoku", "negara": "", "tim": "", "poin": 96}, {"id": "rob", "kode": "ROB", "nama": "Jimmy Robinson", "negara": "USA", "tim": "", "poin": 80}, {"id": "dic", "kode": "DIC", "nama": "Chevaliez Dickett", "negara": "USA", "tim": "", "poin": 56}, {"id": "ric", "kode": "RIC", "nama": "Matias Ricardo", "negara": "MEX", "tim": "", "poin": 45}, {"id": "joh", "kode": "JOH", "nama": "Cleon John", "negara": "USA", "tim": "", "poin": 42}, {"id": "mik", "kode": "MIK", "nama": "Sai Mikazumi", "negara": "JPN", "tim": "", "poin": 29}, {"id": "wer", "kode": "WER", "nama": "Karsten Werner", "negara": "GER", "tim": "", "poin": 28}, {"id": "mor", "kode": "MOR", "nama": "Lando Moraes", "negara": "ESP", "tim": "", "poin": 28}, {"id": "jos", "kode": "JOS", "nama": "Tacito Jose", "negara": "MEX", "tim": "", "poin": 24}, {"id": "yam", "kode": "YAM", "nama": "Kudo Yamazaki", "negara": "JPN", "tim": "", "poin": 23}, {"id": "mog", "kode": "MOG", "nama": "John Morgan", "negara": "USA", "tim": "", "poin": 23}, {"id": "ste", "kode": "STE", "nama": "Lucien Steinhausser", "negara": "USA", "tim": "", "poin": 22}, {"id": "nat", "kode": "NAT", "nama": "Darren Nathaniel", "negara": "USA", "tim": "", "poin": 21}, {"id": "dra", "kode": "DRA", "nama": "Orlando Draco", "negara": "GER", "tim": "", "poin": 18}, {"id": "jas", "kode": "JAS", "nama": "Bobby Jasper", "negara": "USA", "tim": "", "poin": 15}], "poin_tim": {"snr": 136, "cadillac": 129, "nero-velocita": 74, "holywings": 63, "forza-torro-rosso": 60, "parabolica": 52, "apex-kinetic": 38, "amg-apex": 31, "panoramic": 24, "rosa-gazelle": 2}};
 var st=null,last='',edit=false,NS='http://www.w3.org/2000/svg';
 function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x)e.textContent=x;return e}
 function good(d){return d&&Array.isArray(d.fase)&&d.fase.length>0&&d.juara&&typeof d.juara==='object'}
@@ -485,6 +540,82 @@ cp.textContent=ok?'Tersalin \u2714':'Salin manual dari kotak';setTimeout(functio
 window.addEventListener('resize',function(){if(st)lines()});
 window.addEventListener('load',function(){if(st)lines()});
 setTimeout(function(){if(st)lines()},900);
+})();
+</script>
+<script>
+(function(){
+var host=document.getElementById('smb');if(!host)return;
+var up=document.getElementById('smu'),rd=document.getElementById('smr'),eb=document.getElementById('sme'),pn=document.getElementById('smk'),ta=document.getElementById('smj'),cp=document.getElementById('smc'),rs=document.getElementById('smx'),sec=document.getElementById('samc'),ttl=document.getElementById('smh'),lg=document.getElementById('sml'),nt=document.getElementById('smn');
+var tabs=sec.querySelectorAll('.tb button');
+var DEF={"judul": "SAMC Standing", "musim": "2026", "ronde": "", "diperbarui": "", "tim": [{"id": "tim-a", "nama": "Tim A", "warna": "#e11d1d"}, {"id": "tim-b", "nama": "Tim B", "warna": "#1d6fe1"}, {"id": "tim-c", "nama": "Tim C", "warna": "#f08a1c"}, {"id": "tim-d", "nama": "Tim D", "warna": "#17a673"}, {"id": "tim-e", "nama": "Tim E", "warna": "#8a3ee0"}, {"id": "tim-f", "nama": "Tim F", "warna": "#d4aa00"}], "driver": [{"id": "d01", "kode": "DR1", "nama": "Driver 1 (contoh)", "negara": "SA", "tim": "tim-a", "poin": 120}, {"id": "d02", "kode": "DR2", "nama": "Driver 2 (contoh)", "negara": "SA", "tim": "tim-a", "poin": 104}, {"id": "d03", "kode": "DR3", "nama": "Driver 3 (contoh)", "negara": "SA", "tim": "tim-b", "poin": 96}, {"id": "d04", "kode": "DR4", "nama": "Driver 4 (contoh)", "negara": "SA", "tim": "tim-b", "poin": 88}, {"id": "d05", "kode": "DR5", "nama": "Driver 5 (contoh)", "negara": "SA", "tim": "tim-c", "poin": 75}, {"id": "d06", "kode": "DR6", "nama": "Driver 6 (contoh)", "negara": "SA", "tim": "tim-c", "poin": 70}, {"id": "d07", "kode": "DR7", "nama": "Driver 7 (contoh)", "negara": "SA", "tim": "tim-d", "poin": 61}, {"id": "d08", "kode": "DR8", "nama": "Driver 8 (contoh)", "negara": "SA", "tim": "tim-d", "poin": 55}, {"id": "d09", "kode": "DR9", "nama": "Driver 9 (contoh)", "negara": "SA", "tim": "tim-e", "poin": 43}, {"id": "d10", "kode": "DR10", "nama": "Driver 10 (contoh)", "negara": "SA", "tim": "tim-e", "poin": 38}, {"id": "d11", "kode": "DR11", "nama": "Driver 11 (contoh)", "negara": "SA", "tim": "tim-f", "poin": 20}, {"id": "d12", "kode": "DR12", "nama": "Driver 12 (contoh)", "negara": "SA", "tim": "tim-f", "poin": 12}], "poin_tim": {}},st=null,last='',tab='driver',edit=false,tmap={};
+function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x)e.textContent=x;return e}
+function good(d){return d&&Array.isArray(d.tim)&&Array.isArray(d.driver)}
+function num(v){var n=parseFloat(v);return isNaN(n)?0:n}
+function fp(n){return String(Math.round(n*100)/100)}
+function p2(n){return n<10?'0'+n:n}
+function stamp(){var d=new Date();return d.getFullYear()+'-'+p2(d.getMonth()+1)+'-'+p2(d.getDate())+' '+p2(d.getHours())+':'+p2(d.getMinutes())}
+function sync(){st.diperbarui=stamp();ta.value=JSON.stringify(st,null,2)}
+function ini(s){var w=String(s||'?').trim().split(/\s+/);return (w.length>1?w[0][0]+w[1][0]:w[0].slice(0,2)).toUpperCase()}
+function pic(o,key,pre){return o[key]||(o.id?'samc/'+pre+'-'+o.id+'.png':'')}
+function avatar(src,txt,color,cls){var a=el('span','av2'+(cls?' '+cls:''),txt);a.style.background=color||'#555';
+if(src){var im=new Image();im.alt='';im.onload=function(){a.textContent='';a.appendChild(im)};im.src=src}return a}
+var FL={USA:'US',MEX:'MX',JPN:'JP',GER:'DE',ESP:'ES',INA:'ID',IDN:'ID',GBR:'GB',ITA:'IT',NED:'NL',FRA:'FR',AUS:'AU',BRA:'BR',ARG:'AR',MON:'MC',NZL:'NZ',CAN:'CA',THA:'TH',KOR:'KR',CHN:'CN',RUS:'RU',POR:'PT',BEL:'BE',SWE:'SE',FIN:'FI',DEN:'DK',POL:'PL',SUI:'CH',AUT:'AT'};
+function flag(c){var k=FL[String(c||'').toUpperCase()];return k?String.fromCodePoint(127397+k.charCodeAt(0),127397+k.charCodeAt(1))+' ':''}
+function drivers(){var d=st.driver.map(function(x,i){return{x:x,i:i}});d.sort(function(a,b){return (num(b.x.poin)-num(a.x.poin))||(a.i-b.i)});return d.map(function(o){return o.x})}
+function teams(){var sum={},ov=st.poin_tim||{};st.driver.forEach(function(d){sum[d.tim]=(sum[d.tim]||0)+num(d.poin)});
+var r=st.tim.map(function(t,i){var o=ov[t.id],p=(o!==undefined&&o!==null&&o!=='')?num(o):(sum[t.id]||0);return{t:t,p:p,i:i}});
+r.sort(function(a,b){return (b.p-a.p)||(a.i-b.i)});return r}
+function head(cols,cls){var h=el('div','sh'+(cls?' '+cls:''));cols.forEach(function(c){h.appendChild(el('span',c[1]||'',c[0]))});return h}
+function render(){
+tmap={};st.tim.forEach(function(t){tmap[t.id]=t});
+host.textContent='';
+host.className='stb'+((tab==='driver'&&!st.driver.some(function(d){return d.tim&&tmap[d.tim]}))?' noteam':'');
+if(tab==='driver'){
+host.appendChild(head([['POS.'],['DRIVER'],['NEGARA','cn'],['TIM'],['PTS.']]));
+drivers().forEach(function(d,i){var t=tmap[d.tim]||{nama:'',warna:'#4a5568'};
+var r=el('div','sr'+(i<3?' p'+(i+1):''));
+r.appendChild(el('span','ps',String(i+1)));
+var c=el('span','scd');c.appendChild(avatar(pic(d,'foto','driver'),d.kode||'?',t.warna));
+var nm=el('span','dn');nm.appendChild(el('b','',d.kode||''));if(d.nama)nm.appendChild(el('small','',d.nama));c.appendChild(nm);r.appendChild(c);
+r.appendChild(el('span','cn',flag(d.negara)+(d.negara||'')));
+var tt=el('span','sct');if(t.nama){tt.appendChild(avatar(pic(t,'logo','tim'),ini(t.nama),t.warna,'sm2'));tt.appendChild(el('span','',t.nama))}r.appendChild(tt);
+if(edit){var pw=el('span','pt');var inp=document.createElement('input');inp.type='number';inp.step='any';inp.min='0';inp.inputMode='decimal';inp.className='pin';inp.value=num(d.poin);inp.setAttribute('aria-label','Poin '+(d.kode||d.nama||''));
+inp.addEventListener('input',function(){d.poin=num(inp.value);sync()});inp.addEventListener('change',function(){d.poin=num(inp.value);sync();render()});pw.appendChild(inp);r.appendChild(pw)}
+else r.appendChild(el('span','pt',fp(num(d.poin))));
+host.appendChild(r)});
+nt.textContent=edit?'':''
+}else{
+host.appendChild(head([['POS.'],['TIM'],['PTS.']],'t'));
+teams().forEach(function(o,i){var t=o.t;var r=el('div','sr t'+(i<3?' p'+(i+1):''));
+r.appendChild(el('span','ps',String(i+1)));
+var c=el('span','scd');c.appendChild(avatar(pic(t,'logo','tim'),ini(t.nama),t.warna,'lg'));
+var nm=el('span','dn');nm.appendChild(el('b','',t.nama));
+var codes=st.driver.filter(function(d){return d.tim===t.id}).map(function(d){return d.kode||d.nama}).join(' \u00b7 ');if(codes)nm.appendChild(el('small','',codes));
+c.appendChild(nm);r.appendChild(c);
+if(edit){var pw=el('span','pt');var inp=document.createElement('input');inp.type='number';inp.step='any';inp.min='0';inp.inputMode='decimal';inp.className='pin';inp.value=o.p;inp.setAttribute('aria-label','Poin '+t.nama);
+var setp=function(){st.poin_tim=st.poin_tim||{};st.poin_tim[t.id]=num(inp.value);sync()};
+inp.addEventListener('input',setp);inp.addEventListener('change',function(){setp();render()});pw.appendChild(inp);r.appendChild(pw)}
+else r.appendChild(el('span','pt',fp(o.p)));
+host.appendChild(r)});
+}
+nt.textContent=(tab==='tim'&&edit)?'Ubah poin tim langsung di kolom ini.':'';
+ttl.textContent=(st.judul||'SAMC Standing')+(st.musim?' '+st.musim:'');
+rd.textContent=st.ronde||'';up.textContent=st.diperbarui?'Diperbarui: '+st.diperbarui:''}
+function fetchTxt(){return fetch('samc.json?t='+Date.now(),{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.text()})}
+function take(t){var d=JSON.parse(t);if(!good(d))throw 0;last=t;st=d;render();if(edit)sync()}
+function poll(){if(edit||document.hidden)return;fetchTxt().then(function(t){if(t!==last)take(t)}).catch(function(){})}
+fetchTxt().then(take).catch(function(){st=JSON.parse(JSON.stringify(DEF));render()});
+setInterval(poll,30000);
+document.addEventListener('visibilitychange',function(){if(!document.hidden)poll()});
+Array.prototype.forEach.call(tabs,function(b){b.addEventListener('click',function(){tab=b.getAttribute('data-t');Array.prototype.forEach.call(tabs,function(x){x.setAttribute('aria-selected',String(x===b))});if(st)render()})});
+function adm(){eb.hidden=(location.hash!=='#samc-admin')&&!edit}
+adm();window.addEventListener('hashchange',adm);
+eb.addEventListener('click',function(){edit=!edit;pn.hidden=!edit;eb.textContent=edit?'Selesai Edit':'Mode Edit (Admin)';eb.setAttribute('aria-pressed',String(edit));
+if(edit){render();sync()}else{last='';fetchTxt().then(take).catch(function(){render()});adm()}});
+rs.addEventListener('click',function(){fetchTxt().then(take).catch(function(){st=JSON.parse(JSON.stringify(DEF));render();sync()})});
+cp.addEventListener('click',function(){sync();ta.select();var ok=false;try{if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(ta.value);ok=true}else{ok=document.execCommand('copy')}}catch(e){ok=false}
+cp.textContent=ok?'Tersalin \u2714':'Salin manual dari kotak';setTimeout(function(){cp.textContent='Salin JSON'},2500)});
+var li=new Image();li.onload=function(){lg.src=li.src;lg.hidden=false};li.src='samc/samc-logo.png';
 })();
 </script>
 </body>
