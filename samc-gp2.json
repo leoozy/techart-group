@@ -1,0 +1,186 @@
+{
+  "judul": "SAMC Standing Season 3",
+  "musim": "",
+  "ronde": "Scotland GP // Round 7",
+  "diperbarui": "",
+  "tim": [
+    {
+      "id": "g2-cadillac",
+      "nama": "Cadillac Orce",
+      "warna": "#6b7280"
+    },
+    {
+      "id": "g2-eirc",
+      "nama": "Eire Rosso Corse",
+      "warna": "#1c8f3a"
+    },
+    {
+      "id": "g2-levriero",
+      "nama": "Societa Corse Levriero",
+      "warna": "#b88a00"
+    },
+    {
+      "id": "g2-alpine",
+      "nama": "Alpine Nexus Inc",
+      "warna": "#0b5fd1"
+    },
+    {
+      "id": "g2-takoma",
+      "nama": "Takoma Nexus Racing",
+      "warna": "#c8102e"
+    },
+    {
+      "id": "g2-hybrid",
+      "nama": "Hybrid Performance",
+      "warna": "#3b7d00"
+    },
+    {
+      "id": "g2-velocita",
+      "nama": "Techart Velocita Racing",
+      "warna": "#c27b00"
+    },
+    {
+      "id": "g2-afterhours",
+      "nama": "Afterhours Cavalry",
+      "warna": "#7a4a1a"
+    },
+    {
+      "id": "g2-parabolica",
+      "nama": "Scuderia Parabolica Dynova",
+      "warna": "#a37b00"
+    }
+  ],
+  "driver": [
+    {
+      "id": "g2-aiz",
+      "kode": "AIZ",
+      "nama": "Keiiichiro Aizawa",
+      "negara": "",
+      "tim": "",
+      "poin": 139
+    },
+    {
+      "id": "g2-ans",
+      "kode": "ANS",
+      "nama": "Oscar Anstey",
+      "negara": "AUS",
+      "tim": "",
+      "poin": 42
+    },
+    {
+      "id": "g2-ble",
+      "kode": "BLE",
+      "nama": "Vel Blevins",
+      "negara": "GBR",
+      "tim": "",
+      "poin": 38
+    },
+    {
+      "id": "g2-hoj",
+      "kode": "HOJ",
+      "nama": "Ren Hojo",
+      "negara": "JPN",
+      "tim": "",
+      "poin": 37
+    },
+    {
+      "id": "g2-xha",
+      "kode": "XHA",
+      "nama": "Finn Xhaka",
+      "negara": "USA",
+      "tim": "",
+      "poin": 36
+    },
+    {
+      "id": "g2-mic",
+      "kode": "MIC",
+      "nama": "Savero Michelangelo",
+      "negara": "ITA",
+      "tim": "",
+      "poin": 35
+    },
+    {
+      "id": "g2-mas",
+      "kode": "MAS",
+      "nama": "Lucca Masino",
+      "negara": "USA",
+      "tim": "",
+      "poin": 28
+    },
+    {
+      "id": "g2-fuj",
+      "kode": "FUJ",
+      "nama": "Keiichi Fujiwara",
+      "negara": "JPN",
+      "tim": "",
+      "poin": 26
+    },
+    {
+      "id": "g2-zac",
+      "kode": "ZAC",
+      "nama": "Kendrick Zachariah",
+      "negara": "USA",
+      "tim": "",
+      "poin": 22
+    },
+    {
+      "id": "g2-des",
+      "kode": "DES",
+      "nama": "Dony Desmond",
+      "negara": "GER",
+      "tim": "",
+      "poin": 20
+    },
+    {
+      "id": "g2-jun",
+      "kode": "JUN",
+      "nama": "Darius Junquiera",
+      "negara": "BRA",
+      "tim": "",
+      "poin": 18
+    },
+    {
+      "id": "g2-fir",
+      "kode": "FIR",
+      "nama": "Zeano Firmino",
+      "negara": "USA",
+      "tim": "",
+      "poin": 16
+    },
+    {
+      "id": "g2-sch",
+      "kode": "SCH",
+      "nama": "Remco Scheinder",
+      "negara": "GER",
+      "tim": "",
+      "poin": 16
+    },
+    {
+      "id": "g2-elm",
+      "kode": "ELM",
+      "nama": "Kevart Elmont",
+      "negara": "GBR",
+      "tim": "",
+      "poin": 16
+    },
+    {
+      "id": "g2-rot",
+      "kode": "ROT",
+      "nama": "Vlad Rothtaylor",
+      "negara": "SUI",
+      "tim": "",
+      "poin": 15
+    }
+  ],
+  "poin_tim": {
+    "g2-cadillac": 91,
+    "g2-eirc": 75,
+    "g2-levriero": 64,
+    "g2-alpine": 53,
+    "g2-takoma": 51,
+    "g2-hybrid": 32,
+    "g2-velocita": 28,
+    "g2-afterhours": 28,
+    "g2-parabolica": 8
+  }
+}
