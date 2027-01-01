@@ -1,8 +1,8 @@
 {
   "judul": "SAMC Standing",
   "musim": "Season 3",
-  "ronde": "Scotland GP // Round 7",
-  "diperbarui": "31 Dec 2026",
+  "ronde": "Singapore GP // Round 8",
+  "diperbarui": "1 Jan 2026",
   "tim": [
     {
       "id": "g2-cadillac",
@@ -143,7 +143,7 @@
       "id": "g2-bea",
       "kode": "BEA",
       "nama": "Nickuth Bearman",
-      "negara": "GER",
+      "negara": "GBR",
       "tim": "",
       "poin": 18
     },
