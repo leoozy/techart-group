@@ -140,18 +140,18 @@
       "poin": 36
     },
     {
+      "id": "g2-bea",
+      "kode": "BEA",
+      "nama": "Nickuth Bearman",
+      "negara": "GER",
+      "tim": "",
+      "poin": 18
+    },
+    {
       "id": "g2-fir",
       "kode": "FIR",
       "nama": "Zeano Firmino",
       "negara": "USA",
-      "tim": "",
-      "poin": 16
-    },
-    {
-      "id": "g2-sch",
-      "kode": "SCH",
-      "nama": "Remco Scheinder",
-      "negara": "GER",
       "tim": "",
       "poin": 16
     },
